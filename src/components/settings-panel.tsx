@@ -27,11 +27,11 @@ export function SettingsPanel({
   formality,
   targetAudience,
   verbosity,
-  deepHumanization,
+  deepHumanization: _deepHumanization,
   onFormalityChange,
   onTargetAudienceChange,
   onVerbosityChange,
-  onDeepHumanizationChange,
+  onDeepHumanizationChange: _onDeepHumanizationChange,
 }: SettingsPanelProps) {
   const [isExpanded, setIsExpanded] = useState(true);
 
